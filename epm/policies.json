@@ -78,12 +78,25 @@
     "category": "Taxation",
     "proponent": "NSW Labor",
     "status": "Announced proposal",
-    "verified": "2026-12-10",
+    "verified": "2026-12-11",
     "summary": "On 15 October 2026 the government announced a re-election commitment to state duty rollover relief for discretionary trusts opting into the federal transitional Excluded Election Trust arrangement. Detailed eligibility and legislation require review.",
     "sources": [
-      "https://www.nsw.gov.au/departments-and-agencies/nsw-treasury/media-releases"
+      "https://www.nsw.gov.au/ministerial-releases/delivering-certainty-for-nsw-businesses",
+      "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-full-details?id=HANSARD-1820781676-106378&section=HANSARD-1820781676-106408",
+      "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-full-details?id=HANSARD-1820781676-106056&section=HANSARD-1820781676-106084"
     ],
-    "impact": "Potential reduction in restructuring transaction costs; fiscal cost unknown."
+    "impact": "Potential reduction in restructuring transaction costs; fiscal cost unknown.",
+    "evidenceNote": "Commitment covers initial EET election, not blanket relief for transfers of assets to companies. Consultation follows finalisation of federal legislation; state regulatory changes remain proposed.",
+    "history": [
+      {
+        "date": "2026-10-15",
+        "event": "Re-election commitment announced"
+      },
+      {
+        "date": "2026-11-11",
+        "event": "Ministerial written response confirms initial EET election scope"
+      }
+    ]
   },
   {
     "id": "EPM-NSW-005",
