@@ -10,9 +10,36 @@
     "summary": "Proposed threshold of $1.5 million from July 2027 and 4.75% rate for total Australian wages up to and including $10 million; Sydney CPI indexation from July 2028. Current FY2026–27 threshold $1.2 million and rate 5.45%. Not enacted.",
     "sources": [
       "https://www.parliament.nsw.gov.au/parliamentary-business/bills/bill-details?billId=18966",
-      "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/payroll-tax/lodge-and-pay-returns/thresholds-and-rates"
+      "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/payroll-tax/lodge-and-pay-returns/thresholds-and-rates",
+      "https://nswliberal.org.au/news/payroll-tax-relief"
     ],
-    "impact": "Potential reduction in employer tax costs; employment response and fiscal cost not quantified."
+    "impact": "Potential reduction in employer tax costs; employment response and fiscal cost not quantified.",
+    "history": [
+      {
+        "date": "2026-10-13",
+        "event": "Notice of motion"
+      },
+      {
+        "date": "2026-10-22",
+        "event": "Introduced; second reading speech; debate adjourned"
+      },
+      {
+        "date": "2026-11-10",
+        "event": "Legislation Review Digest No. 54"
+      }
+    ],
+    "nextMilestone": {
+      "date": "2027-04-14",
+      "event": "Scheduled lapse under standing orders unless parliamentary circumstances change"
+    },
+    "fiscalCost": null,
+    "parameters": {
+      "baselineThreshold": 1200000,
+      "baselineRate": 0.0545,
+      "proposedThreshold": 1500000,
+      "proposedRate": 0.0475,
+      "maximumAustralianWages": 10000000
+    }
   },
   {
     "id": "EPM-NSW-002",
