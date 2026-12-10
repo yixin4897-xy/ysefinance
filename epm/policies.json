@@ -12,7 +12,7 @@
       "https://www.parliament.nsw.gov.au/parliamentary-business/bills/bill-details?billId=18966",
       "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/payroll-tax/lodge-and-pay-returns/thresholds-and-rates",
       "https://your.nswliberal.org.au/policies/small-business",
-      "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/XN_Payroll%20Tax%20Amendment%20Bill%202026.pdf?serverRelativeUrl=/bill/files/18966/XN_Payroll%20Tax%20Amendment%20Bill%202026.pdf"
+      "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/First%20Print.pdf?serverRelativeUrl=%2Fbill%2Ffiles%2F18966%2FFirst+Print.pdf"
     ],
     "impact": "Potential reduction in employer tax costs; employment response and fiscal cost not quantified.",
     "history": [
@@ -105,12 +105,29 @@
     "category": "Housing",
     "proponent": "NSW Greens",
     "status": "Announced proposal",
-    "verified": "2026-12-10",
+    "verified": "2026-12-11",
     "summary": "Announced 1 December 2026: twelve-month rent freeze, repayment of increases charged since 30 June 2026, followed by a 2% annual cap.",
     "sources": [
       "https://greens.org.au/nsw/cap-rents-now-2027",
-      "https://greens.org.au/nsw/news/media-release/nsw-greens-take-fight-labor-rents-following-historic-victorian-wins"
+      "https://greens.org.au/nsw/news/media-release/nsw-greens-take-fight-labor-rents-following-historic-victorian-wins",
+      "https://cdn.greens.org.au/nsw/news/media-release/rent-control-bills-combat-cost-living-crisis",
+      "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news/changes-to-rental-laws"
     ],
-    "impact": "Potential near-term renter savings and reduced landlord revenue growth; longer-term supply and maintenance effects uncertain."
+    "impact": "Potential near-term renter savings and reduced landlord revenue growth; longer-term supply and maintenance effects uncertain.",
+    "history": [
+      {
+        "date": "2026-10-22",
+        "event": "Rent control bill introduced, according to Greens release"
+      },
+      {
+        "date": "2026-11-10",
+        "event": "Parliamentary scrutiny report discusses retrospective operation"
+      },
+      {
+        "date": "2026-11-11",
+        "event": "Greens report introduction of bills in both houses"
+      }
+    ],
+    "evidenceNote": "Election platform overlaps with earlier bills; current parliamentary disposition requires confirmation. Existing law limits frequency of increases, not a general 2% cap."
   }
 ]
