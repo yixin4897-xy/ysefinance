@@ -11,7 +11,8 @@
     "sources": [
       "https://www.parliament.nsw.gov.au/parliamentary-business/bills/bill-details?billId=18966",
       "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/payroll-tax/lodge-and-pay-returns/thresholds-and-rates",
-      "https://nswliberal.org.au/news/payroll-tax-relief"
+      "https://your.nswliberal.org.au/policies/small-business",
+      "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/XN_Payroll%20Tax%20Amendment%20Bill%202026.pdf?serverRelativeUrl=/bill/files/18966/XN_Payroll%20Tax%20Amendment%20Bill%202026.pdf"
     ],
     "impact": "Potential reduction in employer tax costs; employment response and fiscal cost not quantified.",
     "history": [
@@ -39,7 +40,8 @@
       "proposedThreshold": 1500000,
       "proposedRate": 0.0475,
       "maximumAustralianWages": 10000000
-    }
+    },
+    "evidenceNote": "Private member's bill introduced by Kellie Sloane. Party summary says below $10m; explanatory note explicitly includes $10m. Model uses bill interpretation. No enactment."
   },
   {
     "id": "EPM-NSW-002",
