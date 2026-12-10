@@ -70,5 +70,34 @@
       "https://your.nswliberal.org.au/policies/small-business"
     ],
     "impact": "Potential increase in advisory service capacity; fiscal cost and outcomes not quantified."
+  },
+  {
+    "id": "EPM-NSW-004",
+    "title": "Discretionary trust rollover duty relief",
+    "jurisdiction": "NSW",
+    "category": "Taxation",
+    "proponent": "NSW Labor",
+    "status": "Announced proposal",
+    "verified": "2026-12-10",
+    "summary": "On 15 October 2026 the government announced a re-election commitment to state duty rollover relief for discretionary trusts opting into the federal transitional Excluded Election Trust arrangement. Detailed eligibility and legislation require review.",
+    "sources": [
+      "https://www.nsw.gov.au/departments-and-agencies/nsw-treasury/media-releases"
+    ],
+    "impact": "Potential reduction in restructuring transaction costs; fiscal cost unknown."
+  },
+  {
+    "id": "EPM-NSW-005",
+    "title": "Rent freeze and annual rent cap",
+    "jurisdiction": "NSW",
+    "category": "Housing",
+    "proponent": "NSW Greens",
+    "status": "Announced proposal",
+    "verified": "2026-12-10",
+    "summary": "Announced 1 December 2026: twelve-month rent freeze, repayment of increases charged since 30 June 2026, followed by a 2% annual cap.",
+    "sources": [
+      "https://greens.org.au/nsw/cap-rents-now-2027",
+      "https://greens.org.au/nsw/news/media-release/nsw-greens-take-fight-labor-rents-following-historic-victorian-wins"
+    ],
+    "impact": "Potential near-term renter savings and reduced landlord revenue growth; longer-term supply and maintenance effects uncertain."
   }
 ]
