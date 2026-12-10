@@ -1,0 +1,45 @@
+[
+  {
+    "id": "EPM-NSW-001",
+    "title": "Payroll Tax Amendment Bill 2026",
+    "jurisdiction": "NSW",
+    "category": "Taxation",
+    "proponent": "NSW Liberals and Nationals",
+    "status": "Bill introduced — second reading adjourned",
+    "verified": "2026-12-10",
+    "summary": "Proposed threshold of $1.5 million from July 2027 and 4.75% rate for total Australian wages up to and including $10 million; Sydney CPI indexation from July 2028. Current FY2026–27 threshold $1.2 million and rate 5.45%. Not enacted.",
+    "sources": [
+      "https://www.parliament.nsw.gov.au/parliamentary-business/bills/bill-details?billId=18966",
+      "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/payroll-tax/lodge-and-pay-returns/thresholds-and-rates"
+    ],
+    "impact": "Potential reduction in employer tax costs; employment response and fiscal cost not quantified."
+  },
+  {
+    "id": "EPM-NSW-002",
+    "title": "Business regulation reform",
+    "jurisdiction": "NSW",
+    "category": "Regulation",
+    "proponent": "NSW Liberals and Nationals",
+    "status": "Announced proposal",
+    "verified": "2026-12-10",
+    "summary": "Campaign announced 7 December 2026 proposes consultation, audit and initial regulatory repeals within 100 days of a Coalition government.",
+    "sources": [
+      "https://your.nswliberal.org.au/angus-taylor/news/kellie-sloane-launches-red-tape-rip-up-campaign-to"
+    ],
+    "impact": "Compliance savings and effects on regulatory protections depend on specific measures."
+  },
+  {
+    "id": "EPM-NSW-003",
+    "title": "Business Connect funding",
+    "jurisdiction": "NSW",
+    "category": "Business support",
+    "proponent": "NSW Liberals and Nationals",
+    "status": "Announced proposal",
+    "verified": "2026-12-10",
+    "summary": "Proposal to double Business Connect funding; implementation and budget details not verified.",
+    "sources": [
+      "https://your.nswliberal.org.au/policies/small-business"
+    ],
+    "impact": "Potential increase in advisory service capacity; fiscal cost and outcomes not quantified."
+  }
+]
