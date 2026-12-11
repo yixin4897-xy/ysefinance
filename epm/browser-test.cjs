@@ -27,7 +27,7 @@ const assert = require('node:assert/strict');
  await page.goto('http://127.0.0.1:8000/aesm-research.html');
  await page.locator('#economic-policy-monitor a').click();
  await page.waitForURL('**/economic-policy-monitor.html');
- console.log('PASS viewport '+width);await page.close();
+ await page.locator('#payroll-tax-research a').click(); await page.waitForURL('**/epm/nsw-payroll-tax-reform.html'); assert((await page.locator('main').innerText()).includes('75,850')); assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)); console.log('PASS viewport '+width);await page.close();
  }
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
