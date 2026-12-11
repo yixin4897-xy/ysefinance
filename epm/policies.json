@@ -6,8 +6,8 @@
     "category": "Taxation",
     "proponent": "NSW Liberals and Nationals",
     "status": "Bill introduced — second reading adjourned",
-    "verified": "2026-12-10",
-    "summary": "Proposed threshold of $1.5 million from July 2027 and 4.75% rate for total Australian wages up to and including $10 million; Sydney CPI indexation from July 2028. Current FY2026–27 threshold $1.2 million and rate 5.45%. Not enacted.",
+    "verified": "2026-12-11",
+    "summary": "Proposed threshold of $1.5 million from July 2027 and 4.75% rate for total Australian wages up to and including $10 million; Sydney CPI indexation from July 2028. Current FY2026–27 threshold $1.2 million and rate 5.45%. Not enacted. Above $10 million, the excess is taxed at 5.45% without a further threshold under proposed clause 1C.",
     "sources": [
       "https://www.parliament.nsw.gov.au/parliamentary-business/bills/bill-details?billId=18966",
       "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/payroll-tax/lodge-and-pay-returns/thresholds-and-rates",
@@ -39,7 +39,8 @@
       "baselineRate": 0.0545,
       "proposedThreshold": 1500000,
       "proposedRate": 0.0475,
-      "maximumAustralianWages": 10000000
+      "maximumAustralianWages": 10000000,
+      "upperRate": 0.0545
     },
     "evidenceNote": "Private member's bill introduced by Kellie Sloane. Party summary says below $10m; explanatory note explicitly includes $10m. Model uses bill interpretation. No enactment."
   },
@@ -83,10 +84,12 @@
     "sources": [
       "https://www.nsw.gov.au/ministerial-releases/delivering-certainty-for-nsw-businesses",
       "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-full-details?id=HANSARD-1820781676-106378&section=HANSARD-1820781676-106408",
-      "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-full-details?id=HANSARD-1820781676-106056&section=HANSARD-1820781676-106084"
+      "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-full-details?id=HANSARD-1820781676-106056&section=HANSARD-1820781676-106084",
+      "https://www.legislation.gov.au/C2026A00112/asmade",
+      "https://consult.treasury.gov.au/c2026-822536"
     ],
     "impact": "Potential reduction in restructuring transaction costs; fiscal cost unknown.",
-    "evidenceNote": "Commitment covers initial EET election, not blanket relief for transfers of assets to companies. Consultation follows finalisation of federal legislation; state regulatory changes remain proposed.",
+    "evidenceNote": "Commitment covers initial EET election, not blanket relief for transfers of assets to companies. Consultation follows finalisation of federal legislation; state regulatory changes remain proposed. Federal Tax Reform No. 3 Act received assent on 2 December 2026; schedules 1–3 establish core rules, rollover and election regime. Further Treasury consultation closes 8 January 2027. NSW relief remains a commitment.",
     "history": [
       {
         "date": "2026-10-15",
