@@ -1,7 +1,5 @@
-# EPM v0.5 release candidate — HOLD
+# EPM release candidate — HOLD pending editorial approval
 
-Executed static checks: unique IDs, required string fields, HTTPS source syntax, category/proponent/status option coverage, noindex: 7/7 passed. Prior arithmetic checks: 6/6. These are not browser or live-source tests.
+Browser acceptance run 48697117829 passed at commit 956a742d298d2b3efafa17662c662be30272d6ae. Logs confirm 1440, 768 and 390 px. Tests cover filtering, model boundaries, fetch failure, overflow and Research navigation. Earlier static checks passed. This is not a complete accessibility or legal evidence audit.
 
-Research entry added on draft branch only. Canonical and social metadata added. Keep noindex and omit sitemap until release approval.
-
-Outstanding: actual desktop/mobile browser tests, keyboard navigation and fetch failure; verify exact primary source for EPM-NSW-004 (currently a media-release index), recheck all policy claims and URLs; verify PR mergeability; approve article and publication. Do not merge until these gates pass. No automatic publishing.
+Five selected NSW records; Labor duty relief primary links added. Greens parliamentary disposition and all live source links require final editorial verification. Federal CGT proposal not yet registered. Research draft updated for marginal payroll model; not approved for publication. Keep noindex and omit sitemap until approval. Recheck CI on final head. No automatic publishing.
