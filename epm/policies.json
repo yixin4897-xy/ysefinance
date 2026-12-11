@@ -114,23 +114,33 @@
       "https://greens.org.au/nsw/cap-rents-now-2027",
       "https://greens.org.au/nsw/news/media-release/nsw-greens-take-fight-labor-rents-following-historic-victorian-wins",
       "https://cdn.greens.org.au/nsw/news/media-release/rent-control-bills-combat-cost-living-crisis",
-      "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news/changes-to-rental-laws"
+      "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news/changes-to-rental-laws",
+      "https://www.parliament.nsw.gov.au/parliamentary-business/bills/bill-details?billId=18896",
+      "https://www.parliament.nsw.gov.au/__data/assets/pdf_file/0021/22638/188-12-November-2026-Program.pdf"
     ],
     "impact": "Potential near-term renter savings and reduced landlord revenue growth; longer-term supply and maintenance effects uncertain.",
     "history": [
       {
         "date": "2026-10-22",
-        "event": "Rent control bill introduced, according to Greens release"
+        "event": "Original Assembly bill introduced"
       },
       {
-        "date": "2026-11-10",
-        "event": "Parliamentary scrutiny report discusses retrospective operation"
+        "date": "2026-11-06",
+        "event": "Original Assembly bill lapsed under standing orders"
       },
       {
         "date": "2026-11-11",
-        "event": "Greens report introduction of bills in both houses"
+        "event": "Council notice of motion given for rent control bill"
+      },
+      {
+        "date": "2026-11-12",
+        "event": "Assembly business program lists No. 2 bill notice"
+      },
+      {
+        "date": "2026-12-01",
+        "event": "Election platform announced"
       }
     ],
-    "evidenceNote": "Election platform overlaps with earlier bills; current parliamentary disposition requires confirmation. Existing law limits frequency of increases, not a general 2% cap."
+    "evidenceNote": "Original Assembly bill lapsed; subsequent notices are not enactment. Current disposition of replacement proposals requires confirmation. Existing law limits frequency of increases, not a general 2% cap."
   }
 ]
