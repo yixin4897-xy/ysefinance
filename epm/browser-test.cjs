@@ -16,7 +16,7 @@ const assert = require('node:assert/strict');
  await page.selectOption('#party','');await page.selectOption('#category','');
  await page.selectOption('#status','Announced proposal');
  assert.equal(await page.locator('#records article').count(),4);
- for(const [w,expected] of [['3000000','26,850.00'],['10000000','75,850.00'],['0','0.00'],['10000001','unavailable'],['-1','unavailable'],['','unavailable']]){
+ for(const [w,expected] of [['3000000','26,850.00'],['10000000','75,850.00'],['0','0.00'],['12000000','75,850.00'],['100000001','unavailable'],['-1','unavailable'],['','unavailable']]){
  await page.fill('#wages',w);assert((await page.locator('#scenario').innerText()).includes(expected),w);
  }
  assert.deepEqual(errors,[]);
