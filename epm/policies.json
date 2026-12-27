@@ -184,5 +184,64 @@
       "activeAssetReduction": 0.5
     },
     "evidenceNote": "Schedule 1 items 77B, 78A, 79A and 82 of Act No. 49 of 2026. ATO LCR 2026/D11 is a draft interpretation, not final guidance. Government coverage figures of 2.7 million and 98% are not newly eligible businesses or guaranteed beneficiaries. Political commentary does not change enacted status."
+  },
+  {
+    "id": "EPM-R003",
+    "title": "Federal discretionary trust minimum tax and transitional restructuring",
+    "jurisdiction": "Federal",
+    "category": "Taxation",
+    "proponent": "Federal Labor",
+    "status": "Enacted — future application",
+    "verified": "2026-12-27",
+    "summary": "Stage 1 enacted on 2 December 2026: 30% minimum tax on in-scope income of minimum tax trusts from 1 July 2028; qualifying restructure rollover window 1 July 2027–30 June 2030; alternative excluded election trust (EET) regime. Stage 2 refinements remain under consultation, not law.",
+    "sources": [
+      "https://www.legislation.gov.au/C2026A00112/2026-12-02/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "https://www.legislation.gov.au/C2026A00113/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "https://www.ato.gov.au/businesses-and-organisations/trusts/minimum-tax-on-discretionary-trusts-new-law-update",
+      "https://consult.treasury.gov.au/c2026-822536",
+      "https://www.nsw.gov.au/ministerial-releases/delivering-certainty-for-nsw-businesses",
+      "https://budget.gov.au/content/bp2/download/bp2_2026-27.pdf",
+      "https://budget.gov.au/content/myefo/download/myefo-2026-27.pdf",
+      "https://www.ato.gov.au/businesses-and-organisations/business-bulletins-newsroom/update-on-minimum-tax-on-discretionary-trusts-new-law"
+    ],
+    "impact": "Potentially reduces tax benefits of flexible distributions to low-tax beneficiaries, increases trustee liquidity requirements and may alter succession and investment structures. NSW duty relief remains a distinct re-election commitment (EPM-NSW-004), not enacted.",
+    "history": [
+      {
+        "date": "2026-05-12",
+        "event": "Federal Budget announced measure"
+      },
+      {
+        "date": "2026-10-14",
+        "event": "Tax Reform No. 3 Bill introduced"
+      },
+      {
+        "date": "2026-11-29",
+        "event": "Additional exposure draft consultation opened"
+      },
+      {
+        "date": "2026-12-02",
+        "event": "Acts Nos 112 and 113 received Royal Assent"
+      },
+      {
+        "date": "2026-12-04",
+        "event": "Further consultation materials released"
+      },
+      {
+        "date": "2026-12-09",
+        "event": "ATO published stage 1 versus stage 2 guidance"
+      }
+    ],
+    "nextMilestone": {
+      "date": "2027-01-08",
+      "event": "Treasury consultation scheduled to close; monitor subsequent legislation and guidance"
+    },
+    "parameters": {
+      "minimumRate": 0.3,
+      "minimumTaxApplication": "2028-07-01",
+      "rolloverWindowStart": "2027-07-01",
+      "rolloverWindowEnd": "2030-06-30"
+    },
+    "fiscalCost": null,
+    "evidenceNote": "Original 2026–27 Budget Paper 2 estimated $4.47bn receipts in 2029–30. December MYEFO reports joint tax-reform implementation adjustments, not an independently isolated revised trust-only figure. ATO recommends awaiting final legislation before significant or irreversible decisions."
   }
 ]
