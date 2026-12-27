@@ -142,5 +142,47 @@
       }
     ],
     "evidenceNote": "Original Assembly bill lapsed; subsequent notices are not enactment. Current disposition of replacement proposals requires confirmation. Existing law limits frequency of increases, not a general 2% cap."
+  },
+  {
+    "id": "EPM-R002",
+    "title": "Federal small business CGT reform — active asset reduction",
+    "jurisdiction": "Federal",
+    "category": "Taxation",
+    "proponent": "Federal Labor",
+    "status": "Enacted — future application",
+    "verified": "2026-12-27",
+    "summary": "For assessments for the income year containing 1 July 2027 and later years, the turnover route to the 50% active asset reduction expands from under $2 million to under $10 million. The $6 million maximum net asset value route remains; the three other small business CGT concessions retain their existing turnover limit. Other eligibility conditions continue to apply.",
+    "sources": [
+      "https://www.ato.gov.au/law/view/pdf/acts/20260049.pdf",
+      "https://www.ato.gov.au/law/view/document?docid=COD%2FLCR2026D11%2FNAT%2FATO%2F00001",
+      "https://budget.gov.au/content/myefo/download/myefo-2026-27.pdf",
+      "https://www.pm.gov.au/media/tax-reform-implementation-small-business-and-startups",
+      "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/incentives-and-concessions/small-business-cgt-concessions/small-business-cgt-concessions-eligibility-conditions/maximum-net-asset-value-test",
+      "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/incentives-and-concessions/small-business-cgt-concessions/small-business-cgt-concessions-eligibility-conditions/active-asset-test",
+      "https://www.ato.gov.au/about-ato/ato-advice-and-guidance/advice-under-development-program/advice-under-development-2026-budget-related-issues"
+    ],
+    "impact": "Potentially increases after-tax exit proceeds for newly eligible businesses, with uncertain investment, succession, valuation and revenue effects. MYEFO estimates $300 million in additional concessions over the forward estimates, not an annual cost.",
+    "history": [
+      {
+        "date": "2026-06-26",
+        "event": "Treasury Laws Amendment (Tax Reform No. 1) Act 2026 received Royal Assent"
+      }
+    ],
+    "nextMilestone": {
+      "date": "2027-07-01",
+      "event": "Income year containing this date is the first assessment year affected; check transitional provisions and final ATO guidance"
+    },
+    "fiscalCost": {
+      "amountAUD": 300000000,
+      "period": "MYEFO 2026–27 forward estimates",
+      "type": "Estimated additional tax concessions"
+    },
+    "parameters": {
+      "baselineTurnoverExclusive": 2000000,
+      "reformedTurnoverExclusive": 10000000,
+      "maxNetAssetValueInclusive": 6000000,
+      "activeAssetReduction": 0.5
+    },
+    "evidenceNote": "Schedule 1 items 77B, 78A, 79A and 82 of Act No. 49 of 2026. ATO LCR 2026/D11 is a draft interpretation, not final guidance. Government coverage figures of 2.7 million and 98% are not newly eligible businesses or guaranteed beneficiaries. Political commentary does not change enacted status."
   }
 ]
