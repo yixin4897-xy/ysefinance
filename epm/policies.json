@@ -108,17 +108,19 @@
     "category": "Housing",
     "proponent": "NSW Greens",
     "status": "Announced proposal",
-    "verified": "2026-12-11",
-    "summary": "Announced 1 December 2026: twelve-month rent freeze, repayment of increases charged since 30 June 2026, followed by a 2% annual cap. The platform also proposes standard two-year fixed-term leases.",
+    "verified": "2026-12-28",
+    "summary": "Election platform proposes a twelve-month freeze, repayment of increases since the end of June 2026, and a 2% annual cap linked to the property rather than the tenant. Standard two-year leases also proposed. Not enacted on the evidence reviewed.",
     "sources": [
       "https://greens.org.au/nsw/cap-rents-now-2027",
       "https://greens.org.au/nsw/news/media-release/nsw-greens-take-fight-labor-rents-following-historic-victorian-wins",
       "https://cdn.greens.org.au/nsw/news/media-release/rent-control-bills-combat-cost-living-crisis",
       "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news/changes-to-rental-laws",
       "https://www.parliament.nsw.gov.au/parliamentary-business/bills/bill-details?billId=18896",
-      "https://www.parliament.nsw.gov.au/__data/assets/pdf_file/0021/22638/188-12-November-2026-Program.pdf"
+      "https://www.parliament.nsw.gov.au/__data/assets/pdf_file/0021/22638/188-12-November-2026-Program.pdf",
+      "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/D261117.177.pdf?serverRelativeUrl=%2Fhp%2Fhousepaper%2F31596%2FD261117.177.pdf#page=157",
+      "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/rent-increases"
     ],
-    "impact": "Potential near-term renter savings and reduced landlord revenue growth; longer-term supply and maintenance effects uncertain.",
+    "impact": "Potential near-term rent relief and greater stability for covered tenants, with lower gross landlord rental income growth when the cap binds; longer-term rental availability, maintenance and construction responses are uncertain.",
     "history": [
       {
         "date": "2026-10-22",
@@ -141,7 +143,7 @@
         "event": "Election platform announced"
       }
     ],
-    "evidenceNote": "Original Assembly bill lapsed; subsequent notices are not enactment. Current disposition of replacement proposals requires confirmation. Existing law limits frequency of increases, not a general 2% cap."
+    "evidenceNote": "Original Assembly bill lapsed on 6 November 2026; the 17 November Council notice paper still lists a motion to introduce a rent control bill. The replacement proposals' final disposition remains unverified. Existing general law restricts the timing of increases, not their percentage to 2%. See EPM-R004 research."
   },
   {
     "id": "EPM-R002",
