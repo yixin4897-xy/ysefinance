@@ -51,12 +51,13 @@
     "category": "Regulation",
     "proponent": "NSW Liberals and Nationals",
     "status": "Announced proposal",
-    "verified": "2026-12-11",
-    "summary": "Campaign announced 7 December 2026 proposes consultation, audit and initial regulatory repeals within 100 days of a Coalition government.",
+    "verified": "2026-12-28",
+    "summary": "Coalition announcement of 7 December 2026 proposes a submission portal, published audit and first tranche of repeals within 100 days of a Coalition government. Measures not specified or enacted on the evidence reviewed.",
     "sources": [
-      "https://your.nswliberal.org.au/angus-taylor/news/kellie-sloane-launches-red-tape-rip-up-campaign-to"
+      "https://your.nswliberal.org.au/angus-taylor/news/kellie-sloane-launches-red-tape-rip-up-campaign-to",
+      "https://www.businessnsw.com/news/media-releases/business-welcomes-war-on-red-tape"
     ],
-    "impact": "Compliance savings and effects on regulatory protections depend on specific measures."
+    "impact": "Potential reduction in recurring compliance costs and delays; actual savings, transition costs, protection outcomes and fiscal costs unknown."
   },
   {
     "id": "EPM-NSW-003",
@@ -144,6 +145,21 @@
       }
     ],
     "evidenceNote": "Original Assembly bill lapsed on 6 November 2026; the 17 November Council notice paper still lists a motion to introduce a rent control bill. The replacement proposals' final disposition remains unverified. Existing general law restricts the timing of increases, not their percentage to 2%. See EPM-R004 research."
+  },
+  {
+    "id": "EPM-NSW-006",
+    "title": "Small business planning approval simplification",
+    "jurisdiction": "NSW",
+    "category": "Regulation",
+    "proponent": "NSW Labor",
+    "status": "Announced proposal",
+    "verified": "2026-12-28",
+    "summary": "6 November 2026 election commitment proposes wider exempt and complying development pathways for common business activities, simpler documentation, standardised approval conditions and clearer planning information. Specific implementation and fiscal costs remain unverified.",
+    "sources": [
+      "https://www.nsw.gov.au/ministerial-releases/re-elected-minns-labor-government-to-boost-productivity-and-deliver-more-homes-and-jobs",
+      "https://www.nsw.gov.au/departments-and-agencies/nsw-productivity-and-equality-commission/document-library/review-of-red-tape-nsw-hospitality-sector"
+    ],
+    "impact": "Potential reduction in planning approval preparation costs and waiting times; scope, safety and amenity safeguards, implementation and realised savings require verification."
   },
   {
     "id": "EPM-R002",
