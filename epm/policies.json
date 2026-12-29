@@ -261,5 +261,55 @@
     },
     "fiscalCost": null,
     "evidenceNote": "Original 2026–27 Budget Paper 2 estimated $4.47bn receipts in 2029–30. December MYEFO reports joint tax-reform implementation adjustments, not an independently isolated revised trust-only figure. ATO recommends awaiting final legislation before significant or irreversible decisions."
+  },
+  {
+    "id": "EPM-NSW-007",
+    "title": "Housing planning approval reform",
+    "jurisdiction": "NSW",
+    "category": "Housing",
+    "proponent": "NSW Labor",
+    "status": "Scheduled — future implementation",
+    "verified": "2026-12-29",
+    "summary": "NSW Planning's 3 December 2026 announcement schedules reforms from 1 February 2027, including broader complying development pathways for eligible low-risk proposals and standard conditions. The department describes a possible 20-day pathway versus a 75-day average full development application; these are not matched observations or a guaranteed saving.",
+    "sources": [
+      "https://www.planning.nsw.gov.au/news/new-planning-rules-to-make-building-homes-easier-in-nsw",
+      "https://www.planning.nsw.gov.au/the-planning-system/planning-reforms",
+      "https://www.planning.nsw.gov.au/sites/default/files/2026-12/planning-system-reforms-frequently-asked-questions.pdf"
+    ],
+    "impact": "Potentially lower approval uncertainty and holding costs; construction and completion responses remain unmeasured.",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "event": "Departmental implementation announcement"
+      }
+    ],
+    "nextMilestone": {
+      "date": "2027-02-01",
+      "event": "Scheduled commencement; check operative instruments, transitional provisions and eligibility"
+    },
+    "fiscalCost": null,
+    "evidenceNote": "Scheduled administrative changes, not a claim that every project qualifies or that the new rules are already effective. The precise operative instruments require confirmation."
+  },
+  {
+    "id": "EPM-NSW-008",
+    "title": "First-home-buyer housing construction financing agreement",
+    "jurisdiction": "NSW",
+    "category": "Housing",
+    "proponent": "Federal and NSW Labor",
+    "status": "Announced agreement — implementation pending",
+    "verified": "2026-12-29",
+    "summary": "The 2 December 2026 agreement announces support for more than 100,000 homes with over 32,000 reserved for first-home buyers. Around 3,000 supported homes are expected to be delivered by the end of 2029. The program includes interest-free construction lending, infrastructure and Homes NSW delivery; detailed eligibility and implementation require confirmation.",
+    "sources": [
+      "https://www.nsw.gov.au/ministerial-releases/32000-homes-for-first-home-buyers"
+    ],
+    "impact": "May improve development feasibility and access for eligible buyers, but additional completions, distributional outcomes and net fiscal cost are not yet measurable.",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "event": "Commonwealth–NSW agreement announced"
+      }
+    ],
+    "fiscalCost": null,
+    "evidenceNote": "Funding envelopes are not net fiscal costs. Supported homes may overlap across components; no totals are added together. Delivery estimate is not a guarantee."
   }
 ]
