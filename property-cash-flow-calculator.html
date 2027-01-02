@@ -1,0 +1,69 @@
+<!doctype html><html lang="en-AU"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Investment Property Cash Flow Calculator | YSE Finance</title>
+<meta name="description" content="Estimate NSW stamp duty, upfront cash, rental shortfall and how long your savings could cover an Australian investment property.">
+<link rel="canonical" href="https://ysefinance.com.au/property-cash-flow-calculator.html">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V4FJRRJBD9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-V4FJRRJBD9');
+</script>
+
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:24px;background:#f3f4f0;color:#102a40;font:16px/1.48 Arial}header{background:#0c243b;color:white;padding:30px;border-top:6px solid #f29249}b,small{letter-spacing:1px}header b{color:#ffad70}h1{font:normal clamp(30px,5vw,54px) Georgia;margin:14px 0}p{margin:10px 0}main{display:grid;grid-template-columns:2fr 3fr;gap:18px;margin:18px 0}section,article{background:white;padding:24px}h2{font:26px Georgia;margin:0 0 14px}label,.row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #dde4e7}input{font:16px Arial;width:115px;padding:7px;border:1px solid #b4c6ce;color:#005687;text-align:right}button{background:#103850;color:white;border:0;padding:11px;margin:12px 3px 0 0;cursor:pointer}strong{font: bold 34px Georgia}#total{color:#ac460d}.bar{height:13px;background:#d86a26;margin:5px 0 15px}footer{padding:12px;font-size:14px}a{color:#075d79}input:invalid{background:#ffe4d7}@media(max-width:760px){main{display:block}body{padding:8px}section{margin-bottom:10px}}@media print{button{display:none}body{padding:0;font-size:12px}section,article,header{padding:12px}}
+#dutyBox{background:#eef6f5;padding:14px;margin:12px 0;border-left:4px solid #17736c}#dutyBox p{font-size:14px}select{display:block;width:100%;padding:9px;font:inherit;background:white;color:#103850;border:1px solid #a1bac2}#dutyBox label:first-child{display:block}.highlight{background:#102a40;color:white;padding:16px;margin:12px 0}.highlight strong{display:block;color:#ffb475}#dutyBox input{max-width:50%}[hidden]{display:none!important}.row b{letter-spacing:0;white-space:nowrap}@media(max-width:430px){section{padding:14px}.row,label{flex-wrap:wrap}}
+header a{color:#ffbf80;text-decoration:none}header a:hover{text-decoration:underline}header h1{font-size:clamp(28px,4vw,46px)}main>*{min-width:0}@media(max-width:600px){header{padding:20px}body{overflow-wrap:anywhere}#dutyBox{padding:9px}select{font-size:14px}}</style></head><body>
+<header><b><a href="/">YSE FINANCE</a> &nbsp; / &nbsp; PROPERTY RESEARCH &nbsp; 01–03</b><h1>Investment Property Cash Flow Calculator</h1>Estimate upfront costs, monthly cash flow and your cash buffer. Figures are in AUD. The example assumes an interest-only loan.<p><a href="/#tools">← All calculators</a></p></header>
+<main><section><h2>Change the assumptions</h2><form id=f></form><button onclick="resetAll()">Base case</button><button onclick="stress()">Rate +1 pp &amp; 4 weeks vacant</button><p>The stress button starts from the base case. Figures are illustrative, including all fees.</p></section>
+<section id=results aria-live=polite></section></main>
+<article><h2>Three different payers</h2>
+<p><b>Buyer</b> · The deposit funds equity. Stamp duty is paid to the state and assumed to be paid in cash. The buyer’s agent fee is an upfront expense. Interest and running costs are annual outflows.</p>
+<p><b>Seller</b> · The seller pays the selling agent in this example. The seller fee is excluded from the buyer’s cash requirement.</p>
+<p><b>Lender</b> · The lender pays the broker in this example. Any ongoing commission is omitted. A broker fee you personally agree to pay would be a separate cost.</p>
+<p>Ask each provider who pays them, what changes if the deal falls through, and whether anyone benefits from a referral. A payment is gross revenue before expenses. It does not establish profit or misconduct.</p></article>
+<footer>Interest only, constant balance and rate, 52-week year. Management fees apply to collected rent. Other costs cover rates, insurance and maintenance. Add strata and land tax there if relevant. Includes the selected stamp duty as an upfront payment. Excludes legal and loan costs, mortgage insurance, capital works, changes in property value, tax effects and selling costs for the buyer. Monthly figures are annual averages. This is a partial budget, not total funds to settle or a return forecast. General information only. Confirm duty with the relevant revenue office and obtain advice for your circumstances. YSE Finance provides paid accounting and tax services.
+<p><a href="https://moneysmart.gov.au/home-loans/using-a-mortgage-broker">Moneysmart · Brokers</a> · <a href="https://moneysmart.gov.au/property-investment/buying-an-investment-property">Property costs</a> · <a href="https://moneysmart.gov.au/home-loans/interest-only-home-loans">Interest-only loans</a> · <a href="https://ysefinance.com.au/">YSE Finance</a></p></footer>
+<script>
+const inputs=[['Purchase price ($)',1000000,1e9],['Deposit (%)',10,100],['Annual interest (%)',6.5,100],['Annual scheduled rent ($)',35000,1e8],['Vacant weeks',0,52],['Management fee (%)',6,100],['Other annual costs ($)',5900,1e8],['Buyer’s agent ($)',15000,1e8],['Seller’s agent ($)',20000,1e8],['Lender-paid broker ($)',5000,1e8],['Alternative rent ($)',32000,1e8],['Reserve after purchase ($)',30000,1e9],['Urgent repair ($)',2000,1e8]];
+const form=document.querySelector('#f'),out=document.querySelector('#results');
+const options=`
+<div id=dutyBox>
+<label>Stamp duty (transfer duty)
+<select id=mode><option value=nsw>NSW residential · 2026–27</option><option value=manual>Manual · enter actual duty</option></select></label>
+<div id=automatic>
+<label>Market value ($)<input id=market type=number min=0 step=0.01 max=1000000000 placeholder=Optional></label>
+<p>Leave blank to use the price. Duty uses the higher of price and unencumbered market value.</p>
+<p>Single standard NSW residential investment purchase, 1 July 2026 – 30 June 2027. Includes premium duty where applicable. No concessions or foreign purchaser surcharge.</p>
+<a target=_blank rel=noopener href="https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/transfer-duty/understanding-transfer-duty/calculate-transfer-duty">Check Revenue NSW rates ↗</a>
+</div>
+<div id=manualBox hidden><label>Total duty ($)<input id=manual type=number min=0 required step=0.01 disabled></label>
+<p>Enter the total amount payable, including any surcharge, after any concessions. Enter 0 for a full exemption. Use this mode for other states, dates or special cases.</p></div>
+</div>`;
+function nswDuty(value){
+ const [threshold,base,cents]=[[3870000,194137,700],[1290000,52237,550],[387000,11602,450],[103000,1662,350],[38000,525,175],[18000,225,150],[0,0,125]].find(a=>value>a[0])||[0,0,125];
+ return Math.max(20,base+Math.floor(Math.ceil((value-threshold)/100)*cents/100))
+}
+form.innerHTML=inputs.map(([l,v,m])=>'<label>'+l+'<input type=number required min=0 max='+m+' step=any value='+v+'></label>').join('');
+form.querySelector('label').insertAdjacentHTML('afterend',options);
+const el=id=>document.getElementById(id),fields=Array.from(form.querySelectorAll('label>input')).filter(e=>!e.id);
+fields[0].min='0.01';fields[0].step='0.01';
+form.onsubmit=e=>e.preventDefault();
+const cash=n=>n.toLocaleString('en-AU',{style:'currency',currency:'AUD',maximumFractionDigits:0});
+function resetAll(){form.reset();calc()}function stress(){form.reset();fields[2].value=7.5;fields[4].value=4;calc()}
+function calc(){
+const auto=el('mode').value==='nsw';
+el('market').disabled=!auto;el('manual').disabled=auto;
+el('automatic').hidden=!auto;el('manualBox').hidden=auto;
+if(!auto && el('manual').value===''){out.textContent='Enter the total stamp duty, or 0 for a full exemption.';return}
+if(!form.checkValidity()){out.textContent='Enter a positive price and check the highlighted fields. Percentages cannot exceed 100 and vacancy cannot exceed 52 weeks.';return}
+const [p,d,i,r,w,m,c,b,s,l,alt,res,repair]=Array.from(fields,e=>e.valueAsNumber),loan=p*(1-d/100),rent=r*(52-w)/52,fee=rent*m/100,interest=loan*i/100,cost=interest+c+fee,gap=cost-rent,scale=Math.max(1,cost,rent);
+const value=Math.max(p,Number(el('market').value)||0),duty=auto?nswDuty(value):el('manual').valueAsNumber;
+const upfront=p*d/100+b+duty;
+const row=(a,v)=>'<div class=row><span>'+a+'</span><b>'+cash(v)+'</b></div>',bar=(a,v,color)=>row(a,v)+'<div class=bar style="background:'+color+';width:'+100*v/scale+'%"></div>';
+out.innerHTML='<small>PURCHASE · CASH BUDGET</small><div class=highlight>Buyer upfront subtotal<strong id=upfront>'+cash(upfront)+'</strong>Deposit + buyer’s agent + stamp duty</div>'+row('Buyer deposit',p*d/100)+row('Buyer’s agent',b)+row('Stamp duty '+(auto?'· NSW estimate':'· manual'),duty)+(auto?row('Dutiable value',value):'')+'<p>Excludes legal fees, mortgage insurance and loan costs. Enter the property reserve after paying all upfront costs. Duty does not change the loan or the monthly gap.</p>'+row('Loan balance',loan)+'<h2 style="margin-top:24px">Paid by others</h2>'+row('Seller → selling agent',s)+row('Lender → broker',l)+'<hr style="margin:24px 0;border:1px solid #dde4e7">';
+out.innerHTML+='<small>YEAR ONE · BEFORE TAX</small><h2>Monthly '+(gap>=0?'cash needed':'cash surplus')+'</h2><strong id=total>'+cash(Math.abs(gap)/12)+'</strong><p>'+cash(Math.abs(gap))+' annual '+(gap>=0?'shortfall':'surplus')+'</p>'+bar('Rent collected',rent,'#167679')+bar('Interest and running costs',cost,'#d86a26')+row('Interest to lender',interest)+row('Management',fee)+row('Other costs',c);
+out.innerHTML+='<h2 style="margin-top:24px">Episode 2 · Second opinion</h2>'+row('Alternative annual rent',alt)+row('Monthly change in net rent',(alt-r)*(52-w)/52*(1-m/100)/12)+'<h2 style="margin-top:24px">Episode 3 · Cash buffer</h2><p>Average months covered at the selected rate and vacancy</p><strong>'+(gap>0?(res*12/gap).toFixed(1):'No shortfall')+'</strong><p>Separate test with no rent for the first month, before other running costs</p>'+row('Interest plus urgent repair',interest/12+repair)+row('Reserve remaining',res-interest/12-repair)+'<p>To match the film’s 8.9 months, enter 7.5% with zero vacant weeks. The stress button also adds four vacant weeks. Keep family emergency money separate.</p>'
+}form.onchange=calc;form.oninput=calc;calc()
+</script></body></html>
